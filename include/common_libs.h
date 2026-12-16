@@ -8,6 +8,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include <ctime>
+#include <cstdint>
 #include <cstdio>
 #include <ctype.h>
 
